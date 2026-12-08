@@ -10,33 +10,612 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as CountryRouteRouteImport } from './routes/$country/route'
+import { Route as MaRouteRouteImport } from './routes/ma/route'
+import { Route as CountryIndexRouteImport } from './routes/$country/index'
+import { Route as CountryAProposRouteImport } from './routes/$country/a-propos'
+import { Route as CountryBoutiqueRouteImport } from './routes/$country/boutique'
+import { Route as CountryCgvRouteImport } from './routes/$country/cgv'
+import { Route as CountryCommandeRouteImport } from './routes/$country/commande'
+import { Route as CountryConfidentialiteRouteImport } from './routes/$country/confidentialite'
+import { Route as CountryContactRouteImport } from './routes/$country/contact'
+import { Route as CountryEvenementsRouteImport } from './routes/$country/evenements'
+import { Route as CountryFavorisRouteImport } from './routes/$country/favoris'
+import { Route as CountryMentionsLegalesRouteImport } from './routes/$country/mentions-legales'
+import { Route as CountryPromotionsRouteImport } from './routes/$country/promotions'
+import { Route as CountryRecrutementRouteImport } from './routes/$country/recrutement'
+import { Route as MaIndexRouteImport } from './routes/ma/index'
+import { Route as MaAProposRouteImport } from './routes/ma/a-propos'
+import { Route as MaAcademyRouteImport } from './routes/ma/academy'
+import { Route as MaCatalogueRouteImport } from './routes/ma/catalogue'
+import { Route as MaCgvRouteImport } from './routes/ma/cgv'
+import { Route as MaCommandeRouteImport } from './routes/ma/commande'
+import { Route as MaCommandeRapideRouteImport } from './routes/ma/commande-rapide'
+import { Route as MaConfidentialiteRouteImport } from './routes/ma/confidentialite'
+import { Route as MaContactRouteImport } from './routes/ma/contact'
+import { Route as MaFaqRouteImport } from './routes/ma/faq'
+import { Route as MaFavorisRouteImport } from './routes/ma/favoris'
+import { Route as MaLivraisonRouteImport } from './routes/ma/livraison'
+import { Route as MaMentionsLegalesRouteImport } from './routes/ma/mentions-legales'
+import { Route as MaOffreDeLancementRouteImport } from './routes/ma/offre-de-lancement'
+import { Route as MaPanierRouteImport } from './routes/ma/panier'
+import { Route as MaRecrutementRouteImport } from './routes/ma/recrutement'
+import { Route as MaServicesRouteImport } from './routes/ma/services'
+import { Route as CountryCompteIndexRouteImport } from './routes/$country/compte/index'
+import { Route as CountryCompteConnexionRouteImport } from './routes/$country/compte/connexion'
+import { Route as CountryCompteInscriptionRouteImport } from './routes/$country/compte/inscription'
+import { Route as CountryMarquesIndexRouteImport } from './routes/$country/marques/index'
+import { Route as CountryMarquesSlugRouteImport } from './routes/$country/marques/$slug'
+import { Route as CountryProduitSlugRouteImport } from './routes/$country/produit/$slug'
+import { Route as CountryUtilisationsSlugRouteImport } from './routes/$country/utilisations/$slug'
+import { Route as MaCompteIndexRouteImport } from './routes/ma/compte/index'
+import { Route as MaCompteConnexionRouteImport } from './routes/ma/compte/connexion'
+import { Route as MaCompteInscriptionRouteImport } from './routes/ma/compte/inscription'
+import { Route as MaJournalIndexRouteImport } from './routes/ma/journal/index'
+import { Route as MaJournalSlugRouteImport } from './routes/ma/journal/$slug'
+import { Route as MaMarquesIndexRouteImport } from './routes/ma/marques/index'
+import { Route as MaMarquesSlugRouteImport } from './routes/ma/marques/$slug'
+import { Route as MaProduitSlugRouteImport } from './routes/ma/produit/$slug'
+import { Route as MaSolutionsIndexRouteImport } from './routes/ma/solutions/index'
+import { Route as MaSolutionsSlugRouteImport } from './routes/ma/solutions/$slug'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CountryRouteRoute = CountryRouteRouteImport.update({
+  id: '/$country',
+  path: '/$country',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MaRouteRoute = MaRouteRouteImport.update({
+  id: '/ma',
+  path: '/ma',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CountryIndexRoute = CountryIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => CountryRouteRoute,
+} as any)
+const CountryAProposRoute = CountryAProposRouteImport.update({
+  id: '/a-propos',
+  path: '/a-propos',
+  getParentRoute: () => CountryRouteRoute,
+} as any)
+const CountryBoutiqueRoute = CountryBoutiqueRouteImport.update({
+  id: '/boutique',
+  path: '/boutique',
+  getParentRoute: () => CountryRouteRoute,
+} as any)
+const CountryCgvRoute = CountryCgvRouteImport.update({
+  id: '/cgv',
+  path: '/cgv',
+  getParentRoute: () => CountryRouteRoute,
+} as any)
+const CountryCommandeRoute = CountryCommandeRouteImport.update({
+  id: '/commande',
+  path: '/commande',
+  getParentRoute: () => CountryRouteRoute,
+} as any)
+const CountryConfidentialiteRoute = CountryConfidentialiteRouteImport.update({
+  id: '/confidentialite',
+  path: '/confidentialite',
+  getParentRoute: () => CountryRouteRoute,
+} as any)
+const CountryContactRoute = CountryContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => CountryRouteRoute,
+} as any)
+const CountryEvenementsRoute = CountryEvenementsRouteImport.update({
+  id: '/evenements',
+  path: '/evenements',
+  getParentRoute: () => CountryRouteRoute,
+} as any)
+const CountryFavorisRoute = CountryFavorisRouteImport.update({
+  id: '/favoris',
+  path: '/favoris',
+  getParentRoute: () => CountryRouteRoute,
+} as any)
+const CountryMentionsLegalesRoute = CountryMentionsLegalesRouteImport.update({
+  id: '/mentions-legales',
+  path: '/mentions-legales',
+  getParentRoute: () => CountryRouteRoute,
+} as any)
+const CountryPromotionsRoute = CountryPromotionsRouteImport.update({
+  id: '/promotions',
+  path: '/promotions',
+  getParentRoute: () => CountryRouteRoute,
+} as any)
+const CountryRecrutementRoute = CountryRecrutementRouteImport.update({
+  id: '/recrutement',
+  path: '/recrutement',
+  getParentRoute: () => CountryRouteRoute,
+} as any)
+const MaIndexRoute = MaIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaAProposRoute = MaAProposRouteImport.update({
+  id: '/a-propos',
+  path: '/a-propos',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaAcademyRoute = MaAcademyRouteImport.update({
+  id: '/academy',
+  path: '/academy',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaCatalogueRoute = MaCatalogueRouteImport.update({
+  id: '/catalogue',
+  path: '/catalogue',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaCgvRoute = MaCgvRouteImport.update({
+  id: '/cgv',
+  path: '/cgv',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaCommandeRoute = MaCommandeRouteImport.update({
+  id: '/commande',
+  path: '/commande',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaCommandeRapideRoute = MaCommandeRapideRouteImport.update({
+  id: '/commande-rapide',
+  path: '/commande-rapide',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaConfidentialiteRoute = MaConfidentialiteRouteImport.update({
+  id: '/confidentialite',
+  path: '/confidentialite',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaContactRoute = MaContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaFaqRoute = MaFaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaFavorisRoute = MaFavorisRouteImport.update({
+  id: '/favoris',
+  path: '/favoris',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaLivraisonRoute = MaLivraisonRouteImport.update({
+  id: '/livraison',
+  path: '/livraison',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaMentionsLegalesRoute = MaMentionsLegalesRouteImport.update({
+  id: '/mentions-legales',
+  path: '/mentions-legales',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaOffreDeLancementRoute = MaOffreDeLancementRouteImport.update({
+  id: '/offre-de-lancement',
+  path: '/offre-de-lancement',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaPanierRoute = MaPanierRouteImport.update({
+  id: '/panier',
+  path: '/panier',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaRecrutementRoute = MaRecrutementRouteImport.update({
+  id: '/recrutement',
+  path: '/recrutement',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaServicesRoute = MaServicesRouteImport.update({
+  id: '/services',
+  path: '/services',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const CountryCompteIndexRoute = CountryCompteIndexRouteImport.update({
+  id: '/compte/',
+  path: '/compte/',
+  getParentRoute: () => CountryRouteRoute,
+} as any)
+const CountryCompteConnexionRoute = CountryCompteConnexionRouteImport.update({
+  id: '/compte/connexion',
+  path: '/compte/connexion',
+  getParentRoute: () => CountryRouteRoute,
+} as any)
+const CountryCompteInscriptionRoute =
+  CountryCompteInscriptionRouteImport.update({
+    id: '/compte/inscription',
+    path: '/compte/inscription',
+    getParentRoute: () => CountryRouteRoute,
+  } as any)
+const CountryMarquesIndexRoute = CountryMarquesIndexRouteImport.update({
+  id: '/marques/',
+  path: '/marques/',
+  getParentRoute: () => CountryRouteRoute,
+} as any)
+const CountryMarquesSlugRoute = CountryMarquesSlugRouteImport.update({
+  id: '/marques/$slug',
+  path: '/marques/$slug',
+  getParentRoute: () => CountryRouteRoute,
+} as any)
+const CountryProduitSlugRoute = CountryProduitSlugRouteImport.update({
+  id: '/produit/$slug',
+  path: '/produit/$slug',
+  getParentRoute: () => CountryRouteRoute,
+} as any)
+const CountryUtilisationsSlugRoute = CountryUtilisationsSlugRouteImport.update({
+  id: '/utilisations/$slug',
+  path: '/utilisations/$slug',
+  getParentRoute: () => CountryRouteRoute,
+} as any)
+const MaCompteIndexRoute = MaCompteIndexRouteImport.update({
+  id: '/compte/',
+  path: '/compte/',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaCompteConnexionRoute = MaCompteConnexionRouteImport.update({
+  id: '/compte/connexion',
+  path: '/compte/connexion',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaCompteInscriptionRoute = MaCompteInscriptionRouteImport.update({
+  id: '/compte/inscription',
+  path: '/compte/inscription',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaJournalIndexRoute = MaJournalIndexRouteImport.update({
+  id: '/journal/',
+  path: '/journal/',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaJournalSlugRoute = MaJournalSlugRouteImport.update({
+  id: '/journal/$slug',
+  path: '/journal/$slug',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaMarquesIndexRoute = MaMarquesIndexRouteImport.update({
+  id: '/marques/',
+  path: '/marques/',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaMarquesSlugRoute = MaMarquesSlugRouteImport.update({
+  id: '/marques/$slug',
+  path: '/marques/$slug',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaProduitSlugRoute = MaProduitSlugRouteImport.update({
+  id: '/produit/$slug',
+  path: '/produit/$slug',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaSolutionsIndexRoute = MaSolutionsIndexRouteImport.update({
+  id: '/solutions/',
+  path: '/solutions/',
+  getParentRoute: () => MaRouteRoute,
+} as any)
+const MaSolutionsSlugRoute = MaSolutionsSlugRouteImport.update({
+  id: '/solutions/$slug',
+  path: '/solutions/$slug',
+  getParentRoute: () => MaRouteRoute,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/$country': typeof CountryRouteRouteWithChildren
+  '/ma': typeof MaRouteRouteWithChildren
+  '/$country/a-propos': typeof CountryAProposRoute
+  '/$country/boutique': typeof CountryBoutiqueRoute
+  '/$country/cgv': typeof CountryCgvRoute
+  '/$country/commande': typeof CountryCommandeRoute
+  '/$country/confidentialite': typeof CountryConfidentialiteRoute
+  '/$country/contact': typeof CountryContactRoute
+  '/$country/evenements': typeof CountryEvenementsRoute
+  '/$country/favoris': typeof CountryFavorisRoute
+  '/$country/mentions-legales': typeof CountryMentionsLegalesRoute
+  '/$country/promotions': typeof CountryPromotionsRoute
+  '/$country/recrutement': typeof CountryRecrutementRoute
+  '/ma/a-propos': typeof MaAProposRoute
+  '/ma/academy': typeof MaAcademyRoute
+  '/ma/catalogue': typeof MaCatalogueRoute
+  '/ma/cgv': typeof MaCgvRoute
+  '/ma/commande': typeof MaCommandeRoute
+  '/ma/commande-rapide': typeof MaCommandeRapideRoute
+  '/ma/confidentialite': typeof MaConfidentialiteRoute
+  '/ma/contact': typeof MaContactRoute
+  '/ma/faq': typeof MaFaqRoute
+  '/ma/favoris': typeof MaFavorisRoute
+  '/ma/livraison': typeof MaLivraisonRoute
+  '/ma/mentions-legales': typeof MaMentionsLegalesRoute
+  '/ma/offre-de-lancement': typeof MaOffreDeLancementRoute
+  '/ma/panier': typeof MaPanierRoute
+  '/ma/recrutement': typeof MaRecrutementRoute
+  '/ma/services': typeof MaServicesRoute
+  '/$country/': typeof CountryIndexRoute
+  '/ma/': typeof MaIndexRoute
+  '/$country/compte/connexion': typeof CountryCompteConnexionRoute
+  '/$country/compte/inscription': typeof CountryCompteInscriptionRoute
+  '/$country/marques/$slug': typeof CountryMarquesSlugRoute
+  '/$country/produit/$slug': typeof CountryProduitSlugRoute
+  '/$country/utilisations/$slug': typeof CountryUtilisationsSlugRoute
+  '/ma/compte/connexion': typeof MaCompteConnexionRoute
+  '/ma/compte/inscription': typeof MaCompteInscriptionRoute
+  '/ma/journal/$slug': typeof MaJournalSlugRoute
+  '/ma/marques/$slug': typeof MaMarquesSlugRoute
+  '/ma/produit/$slug': typeof MaProduitSlugRoute
+  '/ma/solutions/$slug': typeof MaSolutionsSlugRoute
+  '/$country/compte/': typeof CountryCompteIndexRoute
+  '/$country/marques/': typeof CountryMarquesIndexRoute
+  '/ma/compte/': typeof MaCompteIndexRoute
+  '/ma/journal/': typeof MaJournalIndexRoute
+  '/ma/marques/': typeof MaMarquesIndexRoute
+  '/ma/solutions/': typeof MaSolutionsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/$country/a-propos': typeof CountryAProposRoute
+  '/$country/boutique': typeof CountryBoutiqueRoute
+  '/$country/cgv': typeof CountryCgvRoute
+  '/$country/commande': typeof CountryCommandeRoute
+  '/$country/confidentialite': typeof CountryConfidentialiteRoute
+  '/$country/contact': typeof CountryContactRoute
+  '/$country/evenements': typeof CountryEvenementsRoute
+  '/$country/favoris': typeof CountryFavorisRoute
+  '/$country/mentions-legales': typeof CountryMentionsLegalesRoute
+  '/$country/promotions': typeof CountryPromotionsRoute
+  '/$country/recrutement': typeof CountryRecrutementRoute
+  '/ma/a-propos': typeof MaAProposRoute
+  '/ma/academy': typeof MaAcademyRoute
+  '/ma/catalogue': typeof MaCatalogueRoute
+  '/ma/cgv': typeof MaCgvRoute
+  '/ma/commande': typeof MaCommandeRoute
+  '/ma/commande-rapide': typeof MaCommandeRapideRoute
+  '/ma/confidentialite': typeof MaConfidentialiteRoute
+  '/ma/contact': typeof MaContactRoute
+  '/ma/faq': typeof MaFaqRoute
+  '/ma/favoris': typeof MaFavorisRoute
+  '/ma/livraison': typeof MaLivraisonRoute
+  '/ma/mentions-legales': typeof MaMentionsLegalesRoute
+  '/ma/offre-de-lancement': typeof MaOffreDeLancementRoute
+  '/ma/panier': typeof MaPanierRoute
+  '/ma/recrutement': typeof MaRecrutementRoute
+  '/ma/services': typeof MaServicesRoute
+  '/$country': typeof CountryIndexRoute
+  '/ma': typeof MaIndexRoute
+  '/$country/compte/connexion': typeof CountryCompteConnexionRoute
+  '/$country/compte/inscription': typeof CountryCompteInscriptionRoute
+  '/$country/marques/$slug': typeof CountryMarquesSlugRoute
+  '/$country/produit/$slug': typeof CountryProduitSlugRoute
+  '/$country/utilisations/$slug': typeof CountryUtilisationsSlugRoute
+  '/ma/compte/connexion': typeof MaCompteConnexionRoute
+  '/ma/compte/inscription': typeof MaCompteInscriptionRoute
+  '/ma/journal/$slug': typeof MaJournalSlugRoute
+  '/ma/marques/$slug': typeof MaMarquesSlugRoute
+  '/ma/produit/$slug': typeof MaProduitSlugRoute
+  '/ma/solutions/$slug': typeof MaSolutionsSlugRoute
+  '/$country/compte': typeof CountryCompteIndexRoute
+  '/$country/marques': typeof CountryMarquesIndexRoute
+  '/ma/compte': typeof MaCompteIndexRoute
+  '/ma/journal': typeof MaJournalIndexRoute
+  '/ma/marques': typeof MaMarquesIndexRoute
+  '/ma/solutions': typeof MaSolutionsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/$country': typeof CountryRouteRouteWithChildren
+  '/ma': typeof MaRouteRouteWithChildren
+  '/$country/a-propos': typeof CountryAProposRoute
+  '/$country/boutique': typeof CountryBoutiqueRoute
+  '/$country/cgv': typeof CountryCgvRoute
+  '/$country/commande': typeof CountryCommandeRoute
+  '/$country/confidentialite': typeof CountryConfidentialiteRoute
+  '/$country/contact': typeof CountryContactRoute
+  '/$country/evenements': typeof CountryEvenementsRoute
+  '/$country/favoris': typeof CountryFavorisRoute
+  '/$country/mentions-legales': typeof CountryMentionsLegalesRoute
+  '/$country/promotions': typeof CountryPromotionsRoute
+  '/$country/recrutement': typeof CountryRecrutementRoute
+  '/ma/a-propos': typeof MaAProposRoute
+  '/ma/academy': typeof MaAcademyRoute
+  '/ma/catalogue': typeof MaCatalogueRoute
+  '/ma/cgv': typeof MaCgvRoute
+  '/ma/commande': typeof MaCommandeRoute
+  '/ma/commande-rapide': typeof MaCommandeRapideRoute
+  '/ma/confidentialite': typeof MaConfidentialiteRoute
+  '/ma/contact': typeof MaContactRoute
+  '/ma/faq': typeof MaFaqRoute
+  '/ma/favoris': typeof MaFavorisRoute
+  '/ma/livraison': typeof MaLivraisonRoute
+  '/ma/mentions-legales': typeof MaMentionsLegalesRoute
+  '/ma/offre-de-lancement': typeof MaOffreDeLancementRoute
+  '/ma/panier': typeof MaPanierRoute
+  '/ma/recrutement': typeof MaRecrutementRoute
+  '/ma/services': typeof MaServicesRoute
+  '/$country/': typeof CountryIndexRoute
+  '/ma/': typeof MaIndexRoute
+  '/$country/compte/connexion': typeof CountryCompteConnexionRoute
+  '/$country/compte/inscription': typeof CountryCompteInscriptionRoute
+  '/$country/marques/$slug': typeof CountryMarquesSlugRoute
+  '/$country/produit/$slug': typeof CountryProduitSlugRoute
+  '/$country/utilisations/$slug': typeof CountryUtilisationsSlugRoute
+  '/ma/compte/connexion': typeof MaCompteConnexionRoute
+  '/ma/compte/inscription': typeof MaCompteInscriptionRoute
+  '/ma/journal/$slug': typeof MaJournalSlugRoute
+  '/ma/marques/$slug': typeof MaMarquesSlugRoute
+  '/ma/produit/$slug': typeof MaProduitSlugRoute
+  '/ma/solutions/$slug': typeof MaSolutionsSlugRoute
+  '/$country/compte/': typeof CountryCompteIndexRoute
+  '/$country/marques/': typeof CountryMarquesIndexRoute
+  '/ma/compte/': typeof MaCompteIndexRoute
+  '/ma/journal/': typeof MaJournalIndexRoute
+  '/ma/marques/': typeof MaMarquesIndexRoute
+  '/ma/solutions/': typeof MaSolutionsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/$country'
+    | '/ma'
+    | '/$country/a-propos'
+    | '/$country/boutique'
+    | '/$country/cgv'
+    | '/$country/commande'
+    | '/$country/confidentialite'
+    | '/$country/contact'
+    | '/$country/evenements'
+    | '/$country/favoris'
+    | '/$country/mentions-legales'
+    | '/$country/promotions'
+    | '/$country/recrutement'
+    | '/ma/a-propos'
+    | '/ma/academy'
+    | '/ma/catalogue'
+    | '/ma/cgv'
+    | '/ma/commande'
+    | '/ma/commande-rapide'
+    | '/ma/confidentialite'
+    | '/ma/contact'
+    | '/ma/faq'
+    | '/ma/favoris'
+    | '/ma/livraison'
+    | '/ma/mentions-legales'
+    | '/ma/offre-de-lancement'
+    | '/ma/panier'
+    | '/ma/recrutement'
+    | '/ma/services'
+    | '/$country/'
+    | '/ma/'
+    | '/$country/compte/connexion'
+    | '/$country/compte/inscription'
+    | '/$country/marques/$slug'
+    | '/$country/produit/$slug'
+    | '/$country/utilisations/$slug'
+    | '/ma/compte/connexion'
+    | '/ma/compte/inscription'
+    | '/ma/journal/$slug'
+    | '/ma/marques/$slug'
+    | '/ma/produit/$slug'
+    | '/ma/solutions/$slug'
+    | '/$country/compte/'
+    | '/$country/marques/'
+    | '/ma/compte/'
+    | '/ma/journal/'
+    | '/ma/marques/'
+    | '/ma/solutions/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/$country/a-propos'
+    | '/$country/boutique'
+    | '/$country/cgv'
+    | '/$country/commande'
+    | '/$country/confidentialite'
+    | '/$country/contact'
+    | '/$country/evenements'
+    | '/$country/favoris'
+    | '/$country/mentions-legales'
+    | '/$country/promotions'
+    | '/$country/recrutement'
+    | '/ma/a-propos'
+    | '/ma/academy'
+    | '/ma/catalogue'
+    | '/ma/cgv'
+    | '/ma/commande'
+    | '/ma/commande-rapide'
+    | '/ma/confidentialite'
+    | '/ma/contact'
+    | '/ma/faq'
+    | '/ma/favoris'
+    | '/ma/livraison'
+    | '/ma/mentions-legales'
+    | '/ma/offre-de-lancement'
+    | '/ma/panier'
+    | '/ma/recrutement'
+    | '/ma/services'
+    | '/$country'
+    | '/ma'
+    | '/$country/compte/connexion'
+    | '/$country/compte/inscription'
+    | '/$country/marques/$slug'
+    | '/$country/produit/$slug'
+    | '/$country/utilisations/$slug'
+    | '/ma/compte/connexion'
+    | '/ma/compte/inscription'
+    | '/ma/journal/$slug'
+    | '/ma/marques/$slug'
+    | '/ma/produit/$slug'
+    | '/ma/solutions/$slug'
+    | '/$country/compte'
+    | '/$country/marques'
+    | '/ma/compte'
+    | '/ma/journal'
+    | '/ma/marques'
+    | '/ma/solutions'
+  id:
+    | '__root__'
+    | '/'
+    | '/$country'
+    | '/ma'
+    | '/$country/a-propos'
+    | '/$country/boutique'
+    | '/$country/cgv'
+    | '/$country/commande'
+    | '/$country/confidentialite'
+    | '/$country/contact'
+    | '/$country/evenements'
+    | '/$country/favoris'
+    | '/$country/mentions-legales'
+    | '/$country/promotions'
+    | '/$country/recrutement'
+    | '/ma/a-propos'
+    | '/ma/academy'
+    | '/ma/catalogue'
+    | '/ma/cgv'
+    | '/ma/commande'
+    | '/ma/commande-rapide'
+    | '/ma/confidentialite'
+    | '/ma/contact'
+    | '/ma/faq'
+    | '/ma/favoris'
+    | '/ma/livraison'
+    | '/ma/mentions-legales'
+    | '/ma/offre-de-lancement'
+    | '/ma/panier'
+    | '/ma/recrutement'
+    | '/ma/services'
+    | '/$country/'
+    | '/ma/'
+    | '/$country/compte/connexion'
+    | '/$country/compte/inscription'
+    | '/$country/marques/$slug'
+    | '/$country/produit/$slug'
+    | '/$country/utilisations/$slug'
+    | '/ma/compte/connexion'
+    | '/ma/compte/inscription'
+    | '/ma/journal/$slug'
+    | '/ma/marques/$slug'
+    | '/ma/produit/$slug'
+    | '/ma/solutions/$slug'
+    | '/$country/compte/'
+    | '/$country/marques/'
+    | '/ma/compte/'
+    | '/ma/journal/'
+    | '/ma/marques/'
+    | '/ma/solutions/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  CountryRouteRoute: typeof CountryRouteRouteWithChildren
+  MaRouteRoute: typeof MaRouteRouteWithChildren
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +627,460 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/$country': {
+      id: '/$country'
+      path: '/$country'
+      fullPath: '/$country'
+      preLoaderRoute: typeof CountryRouteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ma': {
+      id: '/ma'
+      path: '/ma'
+      fullPath: '/ma'
+      preLoaderRoute: typeof MaRouteRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/$country/': {
+      id: '/$country/'
+      path: '/'
+      fullPath: '/$country/'
+      preLoaderRoute: typeof CountryIndexRouteImport
+      parentRoute: typeof CountryRouteRoute
+    }
+    '/$country/a-propos': {
+      id: '/$country/a-propos'
+      path: '/a-propos'
+      fullPath: '/$country/a-propos'
+      preLoaderRoute: typeof CountryAProposRouteImport
+      parentRoute: typeof CountryRouteRoute
+    }
+    '/$country/boutique': {
+      id: '/$country/boutique'
+      path: '/boutique'
+      fullPath: '/$country/boutique'
+      preLoaderRoute: typeof CountryBoutiqueRouteImport
+      parentRoute: typeof CountryRouteRoute
+    }
+    '/$country/cgv': {
+      id: '/$country/cgv'
+      path: '/cgv'
+      fullPath: '/$country/cgv'
+      preLoaderRoute: typeof CountryCgvRouteImport
+      parentRoute: typeof CountryRouteRoute
+    }
+    '/$country/commande': {
+      id: '/$country/commande'
+      path: '/commande'
+      fullPath: '/$country/commande'
+      preLoaderRoute: typeof CountryCommandeRouteImport
+      parentRoute: typeof CountryRouteRoute
+    }
+    '/$country/confidentialite': {
+      id: '/$country/confidentialite'
+      path: '/confidentialite'
+      fullPath: '/$country/confidentialite'
+      preLoaderRoute: typeof CountryConfidentialiteRouteImport
+      parentRoute: typeof CountryRouteRoute
+    }
+    '/$country/contact': {
+      id: '/$country/contact'
+      path: '/contact'
+      fullPath: '/$country/contact'
+      preLoaderRoute: typeof CountryContactRouteImport
+      parentRoute: typeof CountryRouteRoute
+    }
+    '/$country/evenements': {
+      id: '/$country/evenements'
+      path: '/evenements'
+      fullPath: '/$country/evenements'
+      preLoaderRoute: typeof CountryEvenementsRouteImport
+      parentRoute: typeof CountryRouteRoute
+    }
+    '/$country/favoris': {
+      id: '/$country/favoris'
+      path: '/favoris'
+      fullPath: '/$country/favoris'
+      preLoaderRoute: typeof CountryFavorisRouteImport
+      parentRoute: typeof CountryRouteRoute
+    }
+    '/$country/mentions-legales': {
+      id: '/$country/mentions-legales'
+      path: '/mentions-legales'
+      fullPath: '/$country/mentions-legales'
+      preLoaderRoute: typeof CountryMentionsLegalesRouteImport
+      parentRoute: typeof CountryRouteRoute
+    }
+    '/$country/promotions': {
+      id: '/$country/promotions'
+      path: '/promotions'
+      fullPath: '/$country/promotions'
+      preLoaderRoute: typeof CountryPromotionsRouteImport
+      parentRoute: typeof CountryRouteRoute
+    }
+    '/$country/recrutement': {
+      id: '/$country/recrutement'
+      path: '/recrutement'
+      fullPath: '/$country/recrutement'
+      preLoaderRoute: typeof CountryRecrutementRouteImport
+      parentRoute: typeof CountryRouteRoute
+    }
+    '/ma/': {
+      id: '/ma/'
+      path: '/'
+      fullPath: '/ma/'
+      preLoaderRoute: typeof MaIndexRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/a-propos': {
+      id: '/ma/a-propos'
+      path: '/a-propos'
+      fullPath: '/ma/a-propos'
+      preLoaderRoute: typeof MaAProposRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/academy': {
+      id: '/ma/academy'
+      path: '/academy'
+      fullPath: '/ma/academy'
+      preLoaderRoute: typeof MaAcademyRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/catalogue': {
+      id: '/ma/catalogue'
+      path: '/catalogue'
+      fullPath: '/ma/catalogue'
+      preLoaderRoute: typeof MaCatalogueRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/cgv': {
+      id: '/ma/cgv'
+      path: '/cgv'
+      fullPath: '/ma/cgv'
+      preLoaderRoute: typeof MaCgvRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/commande': {
+      id: '/ma/commande'
+      path: '/commande'
+      fullPath: '/ma/commande'
+      preLoaderRoute: typeof MaCommandeRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/commande-rapide': {
+      id: '/ma/commande-rapide'
+      path: '/commande-rapide'
+      fullPath: '/ma/commande-rapide'
+      preLoaderRoute: typeof MaCommandeRapideRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/confidentialite': {
+      id: '/ma/confidentialite'
+      path: '/confidentialite'
+      fullPath: '/ma/confidentialite'
+      preLoaderRoute: typeof MaConfidentialiteRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/contact': {
+      id: '/ma/contact'
+      path: '/contact'
+      fullPath: '/ma/contact'
+      preLoaderRoute: typeof MaContactRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/faq': {
+      id: '/ma/faq'
+      path: '/faq'
+      fullPath: '/ma/faq'
+      preLoaderRoute: typeof MaFaqRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/favoris': {
+      id: '/ma/favoris'
+      path: '/favoris'
+      fullPath: '/ma/favoris'
+      preLoaderRoute: typeof MaFavorisRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/livraison': {
+      id: '/ma/livraison'
+      path: '/livraison'
+      fullPath: '/ma/livraison'
+      preLoaderRoute: typeof MaLivraisonRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/mentions-legales': {
+      id: '/ma/mentions-legales'
+      path: '/mentions-legales'
+      fullPath: '/ma/mentions-legales'
+      preLoaderRoute: typeof MaMentionsLegalesRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/offre-de-lancement': {
+      id: '/ma/offre-de-lancement'
+      path: '/offre-de-lancement'
+      fullPath: '/ma/offre-de-lancement'
+      preLoaderRoute: typeof MaOffreDeLancementRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/panier': {
+      id: '/ma/panier'
+      path: '/panier'
+      fullPath: '/ma/panier'
+      preLoaderRoute: typeof MaPanierRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/recrutement': {
+      id: '/ma/recrutement'
+      path: '/recrutement'
+      fullPath: '/ma/recrutement'
+      preLoaderRoute: typeof MaRecrutementRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/services': {
+      id: '/ma/services'
+      path: '/services'
+      fullPath: '/ma/services'
+      preLoaderRoute: typeof MaServicesRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/$country/compte/': {
+      id: '/$country/compte/'
+      path: '/compte'
+      fullPath: '/$country/compte/'
+      preLoaderRoute: typeof CountryCompteIndexRouteImport
+      parentRoute: typeof CountryRouteRoute
+    }
+    '/$country/compte/connexion': {
+      id: '/$country/compte/connexion'
+      path: '/compte/connexion'
+      fullPath: '/$country/compte/connexion'
+      preLoaderRoute: typeof CountryCompteConnexionRouteImport
+      parentRoute: typeof CountryRouteRoute
+    }
+    '/$country/compte/inscription': {
+      id: '/$country/compte/inscription'
+      path: '/compte/inscription'
+      fullPath: '/$country/compte/inscription'
+      preLoaderRoute: typeof CountryCompteInscriptionRouteImport
+      parentRoute: typeof CountryRouteRoute
+    }
+    '/$country/marques/': {
+      id: '/$country/marques/'
+      path: '/marques'
+      fullPath: '/$country/marques/'
+      preLoaderRoute: typeof CountryMarquesIndexRouteImport
+      parentRoute: typeof CountryRouteRoute
+    }
+    '/$country/marques/$slug': {
+      id: '/$country/marques/$slug'
+      path: '/marques/$slug'
+      fullPath: '/$country/marques/$slug'
+      preLoaderRoute: typeof CountryMarquesSlugRouteImport
+      parentRoute: typeof CountryRouteRoute
+    }
+    '/$country/produit/$slug': {
+      id: '/$country/produit/$slug'
+      path: '/produit/$slug'
+      fullPath: '/$country/produit/$slug'
+      preLoaderRoute: typeof CountryProduitSlugRouteImport
+      parentRoute: typeof CountryRouteRoute
+    }
+    '/$country/utilisations/$slug': {
+      id: '/$country/utilisations/$slug'
+      path: '/utilisations/$slug'
+      fullPath: '/$country/utilisations/$slug'
+      preLoaderRoute: typeof CountryUtilisationsSlugRouteImport
+      parentRoute: typeof CountryRouteRoute
+    }
+    '/ma/compte/': {
+      id: '/ma/compte/'
+      path: '/compte'
+      fullPath: '/ma/compte/'
+      preLoaderRoute: typeof MaCompteIndexRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/compte/connexion': {
+      id: '/ma/compte/connexion'
+      path: '/compte/connexion'
+      fullPath: '/ma/compte/connexion'
+      preLoaderRoute: typeof MaCompteConnexionRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/compte/inscription': {
+      id: '/ma/compte/inscription'
+      path: '/compte/inscription'
+      fullPath: '/ma/compte/inscription'
+      preLoaderRoute: typeof MaCompteInscriptionRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/journal/': {
+      id: '/ma/journal/'
+      path: '/journal'
+      fullPath: '/ma/journal/'
+      preLoaderRoute: typeof MaJournalIndexRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/journal/$slug': {
+      id: '/ma/journal/$slug'
+      path: '/journal/$slug'
+      fullPath: '/ma/journal/$slug'
+      preLoaderRoute: typeof MaJournalSlugRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/marques/': {
+      id: '/ma/marques/'
+      path: '/marques'
+      fullPath: '/ma/marques/'
+      preLoaderRoute: typeof MaMarquesIndexRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/marques/$slug': {
+      id: '/ma/marques/$slug'
+      path: '/marques/$slug'
+      fullPath: '/ma/marques/$slug'
+      preLoaderRoute: typeof MaMarquesSlugRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/produit/$slug': {
+      id: '/ma/produit/$slug'
+      path: '/produit/$slug'
+      fullPath: '/ma/produit/$slug'
+      preLoaderRoute: typeof MaProduitSlugRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/solutions/': {
+      id: '/ma/solutions/'
+      path: '/solutions'
+      fullPath: '/ma/solutions/'
+      preLoaderRoute: typeof MaSolutionsIndexRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
+    '/ma/solutions/$slug': {
+      id: '/ma/solutions/$slug'
+      path: '/solutions/$slug'
+      fullPath: '/ma/solutions/$slug'
+      preLoaderRoute: typeof MaSolutionsSlugRouteImport
+      parentRoute: typeof MaRouteRoute
+    }
   }
 }
 
+interface CountryRouteRouteChildren {
+  CountryAProposRoute: typeof CountryAProposRoute
+  CountryBoutiqueRoute: typeof CountryBoutiqueRoute
+  CountryCgvRoute: typeof CountryCgvRoute
+  CountryCommandeRoute: typeof CountryCommandeRoute
+  CountryConfidentialiteRoute: typeof CountryConfidentialiteRoute
+  CountryContactRoute: typeof CountryContactRoute
+  CountryEvenementsRoute: typeof CountryEvenementsRoute
+  CountryFavorisRoute: typeof CountryFavorisRoute
+  CountryMentionsLegalesRoute: typeof CountryMentionsLegalesRoute
+  CountryPromotionsRoute: typeof CountryPromotionsRoute
+  CountryRecrutementRoute: typeof CountryRecrutementRoute
+  CountryIndexRoute: typeof CountryIndexRoute
+  CountryCompteConnexionRoute: typeof CountryCompteConnexionRoute
+  CountryCompteInscriptionRoute: typeof CountryCompteInscriptionRoute
+  CountryMarquesSlugRoute: typeof CountryMarquesSlugRoute
+  CountryProduitSlugRoute: typeof CountryProduitSlugRoute
+  CountryUtilisationsSlugRoute: typeof CountryUtilisationsSlugRoute
+  CountryCompteIndexRoute: typeof CountryCompteIndexRoute
+  CountryMarquesIndexRoute: typeof CountryMarquesIndexRoute
+}
+
+const CountryRouteRouteChildren: CountryRouteRouteChildren = {
+  CountryAProposRoute: CountryAProposRoute,
+  CountryBoutiqueRoute: CountryBoutiqueRoute,
+  CountryCgvRoute: CountryCgvRoute,
+  CountryCommandeRoute: CountryCommandeRoute,
+  CountryConfidentialiteRoute: CountryConfidentialiteRoute,
+  CountryContactRoute: CountryContactRoute,
+  CountryEvenementsRoute: CountryEvenementsRoute,
+  CountryFavorisRoute: CountryFavorisRoute,
+  CountryMentionsLegalesRoute: CountryMentionsLegalesRoute,
+  CountryPromotionsRoute: CountryPromotionsRoute,
+  CountryRecrutementRoute: CountryRecrutementRoute,
+  CountryIndexRoute: CountryIndexRoute,
+  CountryCompteConnexionRoute: CountryCompteConnexionRoute,
+  CountryCompteInscriptionRoute: CountryCompteInscriptionRoute,
+  CountryMarquesSlugRoute: CountryMarquesSlugRoute,
+  CountryProduitSlugRoute: CountryProduitSlugRoute,
+  CountryUtilisationsSlugRoute: CountryUtilisationsSlugRoute,
+  CountryCompteIndexRoute: CountryCompteIndexRoute,
+  CountryMarquesIndexRoute: CountryMarquesIndexRoute,
+}
+
+const CountryRouteRouteWithChildren = CountryRouteRoute._addFileChildren(
+  CountryRouteRouteChildren,
+)
+
+interface MaRouteRouteChildren {
+  MaAProposRoute: typeof MaAProposRoute
+  MaAcademyRoute: typeof MaAcademyRoute
+  MaCatalogueRoute: typeof MaCatalogueRoute
+  MaCgvRoute: typeof MaCgvRoute
+  MaCommandeRoute: typeof MaCommandeRoute
+  MaCommandeRapideRoute: typeof MaCommandeRapideRoute
+  MaConfidentialiteRoute: typeof MaConfidentialiteRoute
+  MaContactRoute: typeof MaContactRoute
+  MaFaqRoute: typeof MaFaqRoute
+  MaFavorisRoute: typeof MaFavorisRoute
+  MaLivraisonRoute: typeof MaLivraisonRoute
+  MaMentionsLegalesRoute: typeof MaMentionsLegalesRoute
+  MaOffreDeLancementRoute: typeof MaOffreDeLancementRoute
+  MaPanierRoute: typeof MaPanierRoute
+  MaRecrutementRoute: typeof MaRecrutementRoute
+  MaServicesRoute: typeof MaServicesRoute
+  MaIndexRoute: typeof MaIndexRoute
+  MaCompteConnexionRoute: typeof MaCompteConnexionRoute
+  MaCompteInscriptionRoute: typeof MaCompteInscriptionRoute
+  MaJournalSlugRoute: typeof MaJournalSlugRoute
+  MaMarquesSlugRoute: typeof MaMarquesSlugRoute
+  MaProduitSlugRoute: typeof MaProduitSlugRoute
+  MaSolutionsSlugRoute: typeof MaSolutionsSlugRoute
+  MaCompteIndexRoute: typeof MaCompteIndexRoute
+  MaJournalIndexRoute: typeof MaJournalIndexRoute
+  MaMarquesIndexRoute: typeof MaMarquesIndexRoute
+  MaSolutionsIndexRoute: typeof MaSolutionsIndexRoute
+}
+
+const MaRouteRouteChildren: MaRouteRouteChildren = {
+  MaAProposRoute: MaAProposRoute,
+  MaAcademyRoute: MaAcademyRoute,
+  MaCatalogueRoute: MaCatalogueRoute,
+  MaCgvRoute: MaCgvRoute,
+  MaCommandeRoute: MaCommandeRoute,
+  MaCommandeRapideRoute: MaCommandeRapideRoute,
+  MaConfidentialiteRoute: MaConfidentialiteRoute,
+  MaContactRoute: MaContactRoute,
+  MaFaqRoute: MaFaqRoute,
+  MaFavorisRoute: MaFavorisRoute,
+  MaLivraisonRoute: MaLivraisonRoute,
+  MaMentionsLegalesRoute: MaMentionsLegalesRoute,
+  MaOffreDeLancementRoute: MaOffreDeLancementRoute,
+  MaPanierRoute: MaPanierRoute,
+  MaRecrutementRoute: MaRecrutementRoute,
+  MaServicesRoute: MaServicesRoute,
+  MaIndexRoute: MaIndexRoute,
+  MaCompteConnexionRoute: MaCompteConnexionRoute,
+  MaCompteInscriptionRoute: MaCompteInscriptionRoute,
+  MaJournalSlugRoute: MaJournalSlugRoute,
+  MaMarquesSlugRoute: MaMarquesSlugRoute,
+  MaProduitSlugRoute: MaProduitSlugRoute,
+  MaSolutionsSlugRoute: MaSolutionsSlugRoute,
+  MaCompteIndexRoute: MaCompteIndexRoute,
+  MaJournalIndexRoute: MaJournalIndexRoute,
+  MaMarquesIndexRoute: MaMarquesIndexRoute,
+  MaSolutionsIndexRoute: MaSolutionsIndexRoute,
+}
+
+const MaRouteRouteWithChildren =
+  MaRouteRoute._addFileChildren(MaRouteRouteChildren)
+
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  CountryRouteRoute: CountryRouteRouteWithChildren,
+  MaRouteRoute: MaRouteRouteWithChildren,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

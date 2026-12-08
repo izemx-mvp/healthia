@@ -1,0 +1,468 @@
+import { defineProduct } from "./types";
+
+/** BISCO — adhesives, primers, etchants, cleaners, veneer system. */
+export const biscoBondingProducts = [
+  defineProduct({
+    slug: "all-bond-universal",
+    name: "All-Bond Universal",
+    reference: "BIS-B-46000P",
+    brand: "bisco",
+    uses: ["adhesifs", "facettes"],
+    form: "bottle",
+    packaging: "Flacon 6 ml",
+    shortDescription:
+      "Adhésif universel monocomposant photopolymérisable, compatible mordançage total, sélectif et automordançage.",
+    description:
+      "All-Bond Universal est un adhésif monoflacon contenant du MDP, utilisable avec toutes les techniques de mordançage. Sa faible épaisseur de film (inférieure à 10 µm) préserve l'adaptation des restaurations indirectes, et son caractère hydrophobe une fois polymérisé limite la dégradation de l'interface dans le temps. Il adhère à l'émail, à la dentine, à la zircone, au métal et au composite.",
+    indications: [
+      "Restaurations directes en composite et compomère",
+      "Collage des restaurations indirectes avec un ciment résine",
+      "Désensibilisation des surfaces radiculaires exposées",
+      "Réparation intra-orale de composite, céramique et métal",
+      "Scellement immédiat de la dentine (IDS)",
+    ],
+    instructions: [
+      "Mordancer selon la technique choisie (total, sélectif sur émail ou sans mordançage), rincer.",
+      "Appliquer deux couches séparées en frottant 10 à 15 s chacune, sans photopolymériser entre les couches.",
+      "Sécher à l'air au moins 10 s jusqu'à disparition de tout mouvement du solvant : la surface doit être brillante.",
+      "Photopolymériser 10 s.",
+    ],
+    specs: {
+      Type: "Adhésif universel monocomposant",
+      Polymérisation: "Photopolymérisable (dual avec activateur)",
+      Monomère: "MDP",
+      "Épaisseur de film": "< 10 µm",
+      Conditionnement: "Flacon 6 ml",
+    },
+    prices: { dz: 15900, ma: 1030 },
+    featured: 10,
+    related: ["select-hv-etch", "duo-link-universal", "z-prime-plus"],
+    boughtTogether: ["select-hv-etch", "theracal-lc"],
+  }),
+  defineProduct({
+    slug: "all-bond-3",
+    name: "All-Bond 3",
+    reference: "BIS-B-11100P",
+    brand: "bisco",
+    uses: ["adhesifs"],
+    form: "kit",
+    packaging: "Kit : Part A 6 ml + Part B 6 ml + Resin 6 ml",
+    shortDescription:
+      "Système adhésif dual-cure en deux composants, hydrophobe, compatible avec les composites photo, dual et chémopolymérisables.",
+    description:
+      "All-Bond 3 est un système adhésif à mordançage total dont la chimie hydrophobe améliore la durabilité du joint collé. Sa polymérisation dual lui permet d'être associé à tous les composites et ciments résine, y compris chémopolymérisables, sans activateur supplémentaire. Radio-opaque, il convient aux restaurations directes comme aux collages indirects.",
+    indications: [
+      "Restaurations directes en composite",
+      "Collage des restaurations indirectes et des tenons fibrés",
+      "Reconstitutions corono-radiculaires avec composites dual ou chémopolymérisables",
+    ],
+    instructions: [
+      "Mordancer émail et dentine à l'acide phosphorique, rincer et laisser la dentine légèrement humide.",
+      "Mélanger une goutte de Part A et une goutte de Part B.",
+      "Appliquer une à deux couches, sécher délicatement 5 à 10 s.",
+      "Photopolymériser 10 s, ou laisser l'autopolymérisation agir sous les matériaux dual et chémo.",
+    ],
+    specs: {
+      Type: "Adhésif à mordançage total, deux composants",
+      Polymérisation: "Dual (photo + chémo)",
+      "Radio-opacité": "Oui",
+      Conditionnement: "Part A 6 ml, Part B 6 ml, All-Bond 3 Resin 6 ml",
+    },
+    prices: { dz: 21500, ma: 1390 },
+    isNew: true,
+    featured: 6,
+    related: ["all-bond-universal", "core-flo-dc-lite", "duo-link-universal"],
+    boughtTogether: ["select-hv-etch", "core-flo-dc-lite"],
+  }),
+  defineProduct({
+    slug: "universal-primer",
+    name: "Universal Primer",
+    reference: "BIS-X-7600P",
+    brand: "bisco",
+    uses: ["primaires"],
+    form: "bottle",
+    packaging: "Flacon 6 ml",
+    shortDescription:
+      "Primaire monocomposant pour tous les substrats indirects : zircone, alumine, métal, céramiques vitreuses et composite.",
+    description:
+      "Universal Primer associe un silane et des monomères phosphatés dans un seul flacon. Il prépare en une étape l'intrados de toutes les restaurations indirectes avant collage avec un ciment résine, quel que soit le matériau : zircone, disilicate de lithium, céramique feldspathique, métal précieux ou non précieux, composite.",
+    indications: [
+      "Préparation de l'intrados des couronnes, bridges, inlays et onlays",
+      "Traitement des tenons fibrés et métalliques",
+      "Réparation intra-orale des restaurations indirectes",
+    ],
+    instructions: [
+      "Nettoyer l'intrados (ZirClean ou Porcelain Etchant selon le matériau), rincer et sécher.",
+      "Appliquer une couche uniforme de Universal Primer.",
+      "Sécher à l'air 5 s, puis procéder au collage.",
+    ],
+    specs: {
+      Type: "Primaire universel monocomposant",
+      Composition: "Silane + monomères phosphatés (MDP)",
+      Substrats: "Zircone, alumine, métal, céramiques vitreuses, composite",
+      Conditionnement: "Flacon 6 ml",
+    },
+    prices: { dz: 13900, ma: 900 },
+    featured: 5,
+    related: ["z-prime-plus", "porcelain-primer", "zirclean"],
+    boughtTogether: ["zirclean", "duo-link-universal"],
+  }),
+  defineProduct({
+    slug: "bis-silane",
+    name: "BIS-SILANE",
+    reference: "BIS-L-9000P",
+    brand: "bisco",
+    uses: ["primaires", "facettes"],
+    form: "kit",
+    packaging: "Kit : Part A 6 ml + Part B 6 ml",
+    shortDescription:
+      "Silane deux composants pour céramiques vitreuses et composites, activé au mélange pour une silanisation fraîche.",
+    description:
+      "BIS-SILANE est un agent de couplage en deux composants : le mélange extemporané de la Part A et de la Part B active le silane au moment de l'emploi, pour une réactivité maximale. Il crée une liaison chimique entre la surface mordancée d'une céramique vitreuse ou d'un composite et la résine de collage.",
+    indications: [
+      "Silanisation des facettes, inlays et onlays en céramique vitreuse",
+      "Réparation intra-orale de céramique",
+      "Traitement des restaurations indirectes en composite",
+    ],
+    instructions: [
+      "Mordancer la céramique au Porcelain Etchant, rincer et sécher.",
+      "Mélanger une goutte de Part A et une goutte de Part B.",
+      "Appliquer une à plusieurs couches, laisser agir 30 s puis sécher.",
+    ],
+    specs: {
+      Type: "Silane deux composants",
+      Substrats: "Céramiques vitreuses, composite",
+      Conditionnement: "Part A 6 ml, Part B 6 ml",
+    },
+    prices: { dz: 9800, ma: 630 },
+    related: ["porcelain-primer", "porcelain-etchant", "porcelain-bonding-resin"],
+  }),
+  defineProduct({
+    slug: "porcelain-primer",
+    name: "Porcelain Primer",
+    reference: "BIS-L-9050P",
+    brand: "bisco",
+    uses: ["primaires", "facettes"],
+    form: "bottle",
+    packaging: "Flacon 5 ml",
+    shortDescription:
+      "Silane monocomposant pré-hydrolysé, prêt à l'emploi pour les céramiques vitreuses.",
+    description:
+      "Porcelain Primer est un silane prêt à l'emploi, sans mélange. Appliqué sur une céramique vitreuse préalablement mordancée, il assure le couplage chimique avec la résine de collage ou le ciment. C'est le silane du protocole Choice 2 pour les facettes.",
+    indications: [
+      "Silanisation des facettes et restaurations en céramique feldspathique ou disilicate de lithium",
+      "Réparation intra-orale de céramique",
+    ],
+    instructions: [
+      "Mordancer la céramique au Porcelain Etchant, rincer, sécher.",
+      "Appliquer une couche de Porcelain Primer, laisser agir 30 s.",
+      "Sécher à l'air chaud ou tiède, puis appliquer la résine de collage.",
+    ],
+    specs: {
+      Type: "Silane monocomposant pré-hydrolysé",
+      Substrats: "Céramiques vitreuses",
+      Conditionnement: "Flacon 5 ml",
+    },
+    prices: { dz: 8900, ma: 570 },
+    featured: 3,
+    related: ["porcelain-etchant", "choice-2-veneer-cement", "bis-silane"],
+    boughtTogether: ["porcelain-etchant", "choice-2-veneer-cement"],
+  }),
+  defineProduct({
+    slug: "porcelain-bonding-resin",
+    name: "Porcelain Bonding Resin",
+    reference: "BIS-L-9100P",
+    brand: "bisco",
+    uses: ["adhesifs", "facettes"],
+    form: "bottle",
+    packaging: "Flacon 5 ml",
+    shortDescription:
+      "Résine de collage photopolymérisable non chargée, hydrophobe, pour l'intrados des facettes et restaurations céramiques.",
+    description:
+      "Porcelain Bonding Resin est une résine fluide non chargée appliquée sur la céramique silanisée. Elle mouille parfaitement la surface mordancée et améliore l'adaptation du ciment de collage, notamment pour les facettes collées avec Choice 2.",
+    indications: [
+      "Collage des facettes, inlays et onlays en céramique",
+      "Réparation de céramique et de composite",
+    ],
+    instructions: [
+      "Après silanisation, appliquer une fine couche de résine sur l'intrados.",
+      "Étaler à l'air, protéger de la lumière jusqu'à la mise en place du ciment.",
+      "Photopolymériser avec le ciment après mise en place.",
+    ],
+    specs: {
+      Type: "Résine de collage non chargée",
+      Polymérisation: "Photopolymérisable",
+      Conditionnement: "Flacon 5 ml",
+    },
+    prices: { dz: 8400, ma: 540 },
+    related: ["porcelain-primer", "choice-2-veneer-cement"],
+  }),
+  defineProduct({
+    slug: "z-prime-plus",
+    name: "Z-Prime Plus",
+    reference: "BIS-B-16000P",
+    brand: "bisco",
+    uses: ["primaires"],
+    form: "bottle",
+    packaging: "Flacon 4 ml",
+    shortDescription:
+      "Primaire pour zircone, alumine et métal, à base de MDP et de monomères carboxyliques.",
+    description:
+      "Z-Prime Plus améliore significativement l'adhésion des ciments résine à la zircone, à l'alumine et aux alliages métalliques. Monocomposant, il s'applique en une seule couche et sèche en quelques secondes. Compatible avec les ciments photo, dual et chémopolymérisables.",
+    indications: [
+      "Préparation de l'intrados des couronnes et bridges en zircone",
+      "Collage des restaurations métalliques et céramo-métalliques",
+      "Traitement des tenons métalliques",
+    ],
+    instructions: [
+      "Sabler l'intrados puis nettoyer (ZirClean recommandé), rincer, sécher.",
+      "Appliquer une couche uniforme de Z-Prime Plus.",
+      "Sécher à l'air 3 à 5 s, puis coller.",
+    ],
+    specs: {
+      Type: "Primaire zircone / métal",
+      Composition: "MDP + monomères carboxyliques",
+      Conditionnement: "Flacon 4 ml",
+    },
+    prices: { dz: 12500, ma: 810 },
+    featured: 4,
+    related: ["z-prime-plus-mini", "zirclean", "theracem-ca"],
+    boughtTogether: ["zirclean", "theracem-ca"],
+  }),
+  defineProduct({
+    slug: "z-prime-plus-mini",
+    name: "Z-Prime Plus Mini",
+    reference: "BIS-B-16000M",
+    brand: "bisco",
+    uses: ["primaires"],
+    form: "bottle",
+    packaging: "Format Mini — flacon 2 ml",
+    shortDescription:
+      "Le primaire zircone et métal Z-Prime Plus en petit format, pour l'essayer ou équiper un second poste.",
+    description:
+      "Même formulation que Z-Prime Plus, en flacon réduit : idéal pour découvrir le produit, pour un cabinet qui colle ponctuellement de la zircone ou pour un poste de travail supplémentaire.",
+    indications: ["Préparation de l'intrados des restaurations en zircone, alumine et métal"],
+    instructions: [
+      "Sabler puis nettoyer l'intrados, sécher.",
+      "Appliquer une couche, sécher 3 à 5 s, coller.",
+    ],
+    specs: {
+      Type: "Primaire zircone / métal",
+      Composition: "MDP + monomères carboxyliques",
+      Conditionnement: "Flacon 2 ml",
+    },
+    prices: { dz: 6900, ma: 445 },
+    isMini: true,
+    related: ["z-prime-plus", "theracem-ca-mini"],
+  }),
+  defineProduct({
+    slug: "porcelain-etchant",
+    name: "Porcelain Etchant 9,5 %",
+    reference: "BIS-E-8501P",
+    brand: "bisco",
+    uses: ["mordancage", "facettes"],
+    form: "syringe",
+    packaging: "Seringue 2 ml + embouts",
+    shortDescription:
+      "Gel d'acide fluorhydrique tamponné à 9,5 % pour le mordançage des céramiques vitreuses avant silanisation.",
+    description:
+      "Porcelain Etchant crée la micro-rétention nécessaire au collage des céramiques vitreuses. Sa forme gel, colorée, se contrôle précisément sur l'intrados. Le temps d'application dépend de la céramique : plus court pour le disilicate de lithium, plus long pour la céramique feldspathique.",
+    indications: [
+      "Mordançage de l'intrados des facettes, inlays et onlays en céramique vitreuse",
+      "Réparation intra-orale de céramique (avec protection des tissus)",
+    ],
+    instructions: [
+      "Appliquer le gel sur l'intrados : 20 s pour le disilicate de lithium, 90 s pour la céramique feldspathique.",
+      "Rincer abondamment, sécher : la surface doit apparaître givrée.",
+      "Silaniser avec Porcelain Primer ou BIS-SILANE.",
+    ],
+    specs: {
+      Type: "Acide fluorhydrique tamponné",
+      Concentration: "9,5 %",
+      Forme: "Gel coloré",
+      Conditionnement: "Seringue 2 ml",
+    },
+    prices: { dz: 5400, ma: 350 },
+    related: ["porcelain-primer", "choice-2-veneer-cement"],
+  }),
+  defineProduct({
+    slug: "select-hv-etch",
+    name: "Select HV Etch",
+    reference: "BIS-E-5502BP",
+    brand: "bisco",
+    uses: ["mordancage"],
+    form: "syringe",
+    packaging: "2 seringues de 5 ml + embouts",
+    shortDescription:
+      "Gel d'acide phosphorique à 35 % haute viscosité, qui reste exactement là où il est déposé.",
+    description:
+      "Select HV Etch est un gel de mordançage à 35 % d'acide phosphorique dont la haute viscosité permet un mordançage sélectif de l'émail sans coulure. Il se rince facilement et laisse une surface propre, prête pour l'adhésif.",
+    indications: [
+      "Mordançage total ou sélectif de l'émail",
+      "Mordançage avant scellement de sillons",
+      "Nettoyage des restaurations après essai (avec rinçage soigneux)",
+    ],
+    instructions: [
+      "Appliquer le gel sur l'émail puis sur la dentine.",
+      "Laisser agir 15 s (émail et dentine).",
+      "Rincer abondamment au moins 5 s, sécher sans dessécher la dentine.",
+    ],
+    specs: {
+      Type: "Gel de mordançage",
+      Concentration: "Acide phosphorique 35 %",
+      Viscosité: "Haute",
+      Conditionnement: "2 × 5 ml",
+    },
+    prices: { dz: 3900, ma: 250 },
+    featured: 4,
+    related: ["all-bond-universal", "cavity-cleanser"],
+    boughtTogether: ["all-bond-universal", "theracal-lc"],
+  }),
+  defineProduct({
+    slug: "zirclean",
+    name: "ZirClean",
+    reference: "BIS-X-8500P",
+    brand: "bisco",
+    uses: ["primaires"],
+    form: "syringe",
+    packaging: "Seringue 5 g + embouts",
+    shortDescription:
+      "Gel nettoyant extra-oral qui élimine la contamination salivaire de la zircone et des restaurations après essai.",
+    description:
+      "Après l'essayage, les phosphates de la salive se fixent sur la zircone et réduisent l'adhésion. ZirClean, un gel alcalin, décontamine l'intrados en 20 secondes sans altérer la surface, avant application du primaire.",
+    indications: [
+      "Nettoyage de l'intrados des restaurations en zircone, disilicate de lithium et métal après essai",
+    ],
+    instructions: [
+      "Après essai, rincer et sécher la restauration.",
+      "Appliquer ZirClean sur l'intrados, laisser agir 20 s.",
+      "Rincer abondamment, sécher, puis appliquer le primaire.",
+    ],
+    specs: {
+      Type: "Gel nettoyant extra-oral",
+      "Temps d'action": "20 s",
+      Conditionnement: "Seringue 5 g",
+    },
+    prices: { dz: 6500, ma: 420 },
+    related: ["z-prime-plus", "universal-primer"],
+  }),
+  defineProduct({
+    slug: "cavity-cleanser",
+    name: "Cavity Cleanser 135 ml",
+    reference: "BIS-X-8000P",
+    brand: "bisco",
+    uses: ["mordancage", "protection-pulpaire"],
+    form: "bottle",
+    packaging: "Flacon 135 ml",
+    shortDescription:
+      "Solution de digluconate de chlorhexidine à 2 % pour nettoyer la cavité avant le collage.",
+    description:
+      "Cavity Cleanser nettoie et humidifie la préparation avant l'application de l'adhésif. À 2 % de chlorhexidine, il est compatible avec les systèmes adhésifs BISCO et s'applique au pinceau ou à la boulette.",
+    indications: [
+      "Nettoyage des préparations cavitaires et des préparations pour couronnes",
+      "Réhumidification de la dentine après mordançage",
+    ],
+    instructions: [
+      "Appliquer la solution sur la préparation à l'aide d'une microbrosse.",
+      "Éliminer l'excès par aspiration ou séchage léger, sans dessécher.",
+      "Poursuivre avec l'adhésif.",
+    ],
+    specs: {
+      Type: "Solution nettoyante",
+      Composition: "Digluconate de chlorhexidine 2 %",
+      Conditionnement: "Flacon 135 ml",
+    },
+    prices: { dz: 4600, ma: 295 },
+    related: ["select-hv-etch", "all-bond-universal"],
+  }),
+  defineProduct({
+    slug: "choice-2-try-in-paste-kit",
+    name: "Choice 2 Try-in Paste Kit",
+    reference: "BIS-C-7020P",
+    brand: "bisco",
+    uses: ["facettes"],
+    form: "kit",
+    shades: ["Translucide", "Milky Bright", "A1", "A2", "A3"],
+    packaging: "Kit de pâtes d'essai hydrosolubles",
+    shortDescription:
+      "Pâtes d'essai hydrosolubles, assorties aux teintes du ciment Choice 2, pour valider la teinte avec le patient.",
+    description:
+      "Les pâtes d'essai Choice 2 reproduisent fidèlement la teinte du ciment polymérisé. Elles permettent de valider l'esthétique finale des facettes avec le patient avant le collage, puis s'éliminent simplement à l'eau.",
+    indications: ["Essai esthétique des facettes avant collage avec Choice 2 Veneer Cement"],
+    instructions: [
+      "Déposer la pâte dans l'intrados de la facette et la positionner.",
+      "Valider la teinte avec le patient.",
+      "Rincer à l'eau, puis nettoyer l'intrados avant le collage.",
+    ],
+    specs: {
+      Type: "Pâte d'essai hydrosoluble",
+      Teintes: "Assorties au ciment Choice 2",
+    },
+    prices: { dz: 9900, ma: 640 },
+    isPromo: true,
+    promoPercent: 30,
+    related: ["choice-2-veneer-cement", "choice-2-starter-kit"],
+  }),
+  defineProduct({
+    slug: "choice-2-veneer-cement",
+    name: "Choice 2 Veneer Cement",
+    reference: "BIS-C-7000P",
+    brand: "bisco",
+    uses: ["facettes", "ciments"],
+    form: "syringe",
+    shades: ["Translucide", "Milky Bright", "A1", "A2", "A3"],
+    variants: [{ label: "Teinte", options: ["Translucide", "Milky Bright", "A1", "A2", "A3"] }],
+    packaging: "Seringue 3,5 g + embouts",
+    shortDescription:
+      "Ciment photopolymérisable pour facettes, stable en teinte, avec un temps de travail confortable sous l'éclairage du scialytique.",
+    description:
+      "Choice 2 est un ciment de collage exclusivement photopolymérisable, formulé sans amine pour une stabilité de teinte durable. Sa consistance et son temps de travail permettent de positionner sereinement plusieurs facettes avant le tack-cure, et l'élimination des excès est simple.",
+    indications: [
+      "Collage des facettes en céramique et en composite",
+      "Collage des restaurations antérieures fines et translucides",
+    ],
+    instructions: [
+      "Préparer la facette : Porcelain Etchant, Porcelain Primer, Porcelain Bonding Resin.",
+      "Préparer la dent : mordançage, adhésif.",
+      "Déposer le ciment, positionner la facette, tack-cure 2 à 3 s et retirer les excès.",
+      "Photopolymériser 40 s par face.",
+    ],
+    specs: {
+      Type: "Ciment résine photopolymérisable",
+      "Stabilité de teinte": "Formule sans amine",
+      Conditionnement: "Seringue 3,5 g",
+    },
+    prices: { dz: 12900, ma: 830 },
+    isPromo: true,
+    promoPercent: 30,
+    featured: 6,
+    related: ["choice-2-try-in-paste-kit", "porcelain-primer", "porcelain-etchant"],
+    boughtTogether: ["porcelain-etchant", "porcelain-primer"],
+  }),
+  defineProduct({
+    slug: "choice-2-starter-kit",
+    name: "Choice 2 Starter Kit",
+    reference: "BIS-C-7100P",
+    brand: "bisco",
+    uses: ["facettes"],
+    form: "kit",
+    packaging: "Coffret complet facettes",
+    shortDescription:
+      "Tout le protocole facettes en un coffret : ciment, pâtes d'essai, mordançage céramique, silane et adhésif.",
+    description:
+      "Le Choice 2 Starter Kit réunit les produits nécessaires au collage des facettes : seringues de ciment Choice 2 et pâtes d'essai assorties, Porcelain Etchant, Porcelain Primer, Select HV Etch et un adhésif. Idéal pour s'équiper en une fois avec un protocole cohérent.",
+    indications: ["Équipement complet pour le collage des facettes en céramique"],
+    instructions: [
+      "Suivre le protocole Choice 2 : essai, préparation de la facette, préparation de la dent, collage.",
+    ],
+    specs: {
+      Contenu: "Ciment Choice 2, pâtes d'essai, Porcelain Etchant, Porcelain Primer, Select HV Etch, adhésif",
+      Polymérisation: "Photopolymérisable",
+    },
+    prices: { dz: 48900, ma: 3150 },
+    isPromo: true,
+    promoPercent: 30,
+    featured: 7,
+    related: ["choice-2-veneer-cement", "choice-2-try-in-paste-kit"],
+  }),
+];

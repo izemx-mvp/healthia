@@ -8,8 +8,34 @@
 // hosting already compresses at the edge.
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
+import type { Plugin } from "vite";
+
+import { writeImageManifest } from "./scripts/image-manifest.mjs";
+
+/**
+ * Keeps src/generated/image-manifest.ts in sync with public/images: written on dev start and
+ * build start, rewritten when an image is added or removed while the dev server runs.
+ */
+function imageManifest(): Plugin {
+  const isImage = (file: string) => file.replaceAll("\\", "/").includes("/public/images/");
+  return {
+    name: "healthia:image-manifest",
+    buildStart() {
+      writeImageManifest();
+    },
+    configureServer(server) {
+      writeImageManifest();
+      const sync = (file: string) => {
+        if (isImage(file)) writeImageManifest();
+      };
+      server.watcher.on("add", sync);
+      server.watcher.on("unlink", sync);
+    },
+  };
+}
 
 export default defineConfig({
+  plugins: [imageManifest()],
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
