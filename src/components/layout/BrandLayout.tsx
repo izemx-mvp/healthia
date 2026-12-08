@@ -6,6 +6,7 @@ import type { Brand } from "@/config/brands";
 import { BrandProvider } from "@/lib/brand-context";
 import { rehydrateBrandStores } from "@/lib/stores/create-brand-store";
 import { useUi } from "@/lib/stores/ui";
+import { useHtmlTheme } from "@/lib/use-html-theme";
 
 import { CartDrawer } from "./CartDrawer";
 import { FloatingButtons } from "./FloatingButtons";
@@ -21,6 +22,7 @@ const SmoothScroll = lazy(() => import("./SmoothScroll"));
 /** Global layout of a country site: theme wrapper, chrome, overlays, then the page. */
 export function BrandLayout({ brand }: { brand: Brand }) {
   const [smooth, setSmooth] = useState(false);
+  useHtmlTheme({ brand: brand.id });
 
   useEffect(() => {
     void rehydrateBrandStores(brand.id).then(() => useUi.getState().setHydrated());

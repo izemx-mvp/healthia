@@ -5,6 +5,7 @@ import { Toaster } from "@/components/ui/sonner";
 import { sinnova } from "@/config/brands/sinnova";
 import { BrandProvider } from "@/lib/brand-context";
 import { rehydrateBrandStores } from "@/lib/stores/create-brand-store";
+import { useHtmlTheme } from "@/lib/use-html-theme";
 
 import { useSnUi } from "../../lib/ui-store";
 import { CartPanel } from "./CartPanel";
@@ -23,6 +24,7 @@ const CustomCursor = lazy(() => import("../motion/CustomCursor"));
 /** Shell of the Sinnova site. Shared stores read the "ma:" keys through the brand context. */
 export function SinnovaLayout({ children }: { children?: ReactNode }) {
   const [rich, setRich] = useState({ scroll: false, cursor: false });
+  useHtmlTheme({ site: "sinnova" });
 
   useEffect(() => {
     void rehydrateBrandStores(sinnova.id).then(() => useSnUi.getState().set({ hydrated: true }));

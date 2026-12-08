@@ -598,13 +598,13 @@ html.lenis body {
   color-scheme: light;
 }
 
-[data-site="sinnova"] body,
 /* Grid items may shrink below their content width: long non-wrapping text (truncated names,
  * prices) can never widen a column past the screen on mobile. */
 [data-site="sinnova"] .grid > * {
   min-width: 0;
 }
 
+[data-site="sinnova"] body,
 [data-site="sinnova"] .sn-root {
   background-color: var(--sn-sand);
   color: var(--sn-ink);
